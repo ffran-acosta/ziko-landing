@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ziko · Remeras 100% algodón · Rosario</title>
+    <meta
+      name="description"
+      content="Remeras 100% algodón desde Rosario. Diseños propios, personalizados y remeras para locales."
+    />
+    <link rel="icon" href="/logo-ziko.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <a href="#inicio" class="header__logo" aria-label="Ziko, inicio">
+        <img src="/logo-ziko.jpg" alt="Ziko" />
+      </a>
+      <button class="header__toggle" aria-expanded="false" aria-controls="nav">Menú</button>
+      <nav id="nav" class="nav">
+        <a href="#que-hacemos">Qué hacemos</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn--small" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
+          Pedí la tuya
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <img class="hero__logo" src="/logo-ziko.jpg" alt="Logo de Ziko" />
+        <h1 class="hero__title">Remeras 100% algodón.<br />Diseñadas en Rosario.</h1>
+        <p class="hero__text">
+          Diseños propios, personalizados con tu idea y remeras para tu local.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
+            Mandame tu diseño
+          </a>
+          <a
+            class="btn btn--ghost"
+            href="https://www.instagram.com/remeras.zik0/"
+            target="_blank"
+            rel="noopener"
+          >
+            Ver los diseños
+          </a>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
+          <span>100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
+        </div>
+      </div>
+
+      <section id="que-hacemos" class="section">
+        <h2 class="section__title">Qué hacemos</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card__num">01</span>
+            <h3>Diseños propios</h3>
+            <p>Colecciones con identidad Ziko. Elegí la que más te guste y la tenés.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">02</span>
+            <h3>Personalizadas</h3>
+            <p>Traé tu idea, tu dibujo o tu frase y la convertimos en tu remera.</p>
+          </article>
+          <article class="card">
+            <span class="card__num">03</span>
+            <h3>Para locales</h3>
+            <p>Remeras para tu equipo o tu marca, con el logo de tu negocio.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="como-pedir" class="section section--dark">
+        <h2 class="section__title">Cómo pedir</h2>
+        <ol class="steps">
+          <li>
+            <h3>Elegí o mandá tu diseño</h3>
+            <p>Escribime por Instagram con el diseño que te gustó o con tu idea.</p>
+          </li>
+          <li>
+            <h3>Talle y color</h3>
+            <p>Te paso la guía de talles y definimos juntos la remera.</p>
+          </li>
+          <li>
+            <h3>La recibís</h3>
+            <p>Coordinamos el pago y el envío o retiro en Rosario.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="contacto" class="section contact">
+        <h2 class="section__title">¿Tenés una idea?</h2>
+        <p class="contact__text">Mandámela y la hacemos remera.</p>
+        <a class="btn btn--big" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
+          Escribime en Instagram
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Ziko · Rosario, Argentina</p>
+      <div class="footer__links">
+        <a href="https://www.instagram.com/remeras.zik0/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.threads.com/@remeras.zik0" target="_blank" rel="noopener">Threads</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
