@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ziko · Remeras 100% algodón · Rosario</title>
+    <title>Ziko · Remeras · Rosario</title>
     <meta
       name="description"
-      content="Remeras 100% algodón desde Rosario. Diseños propios, personalizados y remeras para locales."
+      content="Remeras desde Rosario. Diseños propios, personalizados y remeras para locales."
     />
     <link rel="icon" href="/logo-ziko.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -27,9 +27,6 @@
         <a href="#modelos">Modelos</a>
         <a href="#como-pedir">Cómo pedir</a>
         <a href="#contacto">Contacto</a>
-        <a class="btn btn--small" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
-          Pedí la tuya
-        </a>
       </nav>
     </header>
 
@@ -37,29 +34,22 @@
       <div class="intro">
       <section id="inicio" class="hero">
         <img class="hero__logo" src="/logo-ziko.jpg" alt="Logo de Ziko" />
-        <h1 class="hero__title">Remeras 100% algodón.<br />Diseñadas en Rosario.</h1>
+        <h1 class="hero__title">Remeras diseñadas<br />en Rosario.</h1>
         <p class="hero__text">
           Diseños propios, personalizados con tu idea y remeras para tu local.
         </p>
         <div class="hero__actions">
-          <a class="btn" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
+          <a class="btn" href="https://wa.me/5493416858824" target="_blank" rel="noopener">
             Mandame tu diseño
           </a>
-          <a
-            class="btn btn--ghost"
-            href="https://www.instagram.com/remeras.zik0/"
-            target="_blank"
-            rel="noopener"
-          >
-            Ver los diseños
-          </a>
+          <a class="btn btn--ghost" href="#modelos">Ver los diseños</a>
         </div>
       </section>
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee__track">
-          <span>100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★ 100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
-          <span>100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★ 100% algodón ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
+          <span>Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
+          <span>Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★ Diseños propios ★ Personalizadas ★ Para locales ★ Rosario, AR ★</span>
         </div>
       </div>
       </div>
@@ -87,16 +77,12 @@
 
       <section id="modelos" class="section">
         <h2 class="section__title">Modelos realizados</h2>
+        <div id="modelos-colores" class="filters" role="group" aria-label="Color"></div>
+        <div id="modelos-filtros" class="filters" role="group" aria-label="Categorías"></div>
         <div id="modelos-grid" class="gallery"></div>
+        <p id="sin-resultados" class="gallery__empty" hidden>No hay modelos con este filtro.</p>
         <div class="gallery__more">
-          <a
-            class="btn btn--ghost"
-            href="https://www.instagram.com/remeras.zik0/"
-            target="_blank"
-            rel="noopener"
-          >
-            Ver más en Instagram
-          </a>
+          <button id="ver-mas" class="btn" type="button">Ver más</button>
         </div>
       </section>
 
@@ -105,11 +91,15 @@
         <ol class="steps">
           <li>
             <h3>Elegí o mandá tu diseño</h3>
-            <p>Escribime por Instagram con el diseño que te gustó o con tu idea.</p>
+            <p>
+              Escribime por
+              <a href="https://wa.me/5493416858824" target="_blank" rel="noopener">WhatsApp</a>
+              con el diseño que te gustó o con tu idea.
+            </p>
           </li>
           <li>
             <h3>Talle y color</h3>
-            <p>Te paso la guía de talles y definimos juntos la remera.</p>
+            <p>Elegí talle y color en cada modelo y te confirmamos el pedido.</p>
           </li>
           <li>
             <h3>La recibís</h3>
@@ -121,8 +111,8 @@
       <section id="contacto" class="section contact">
         <h2 class="section__title">¿Tenés una idea?</h2>
         <p class="contact__text">Mandámela y la hacemos remera.</p>
-        <a class="btn btn--big" href="https://ig.me/m/remeras.zik0" target="_blank" rel="noopener">
-          Escribime en Instagram
+        <a class="btn btn--big" href="https://wa.me/5493416858824" target="_blank" rel="noopener">
+          Escribime por WhatsApp
         </a>
       </section>
     </main>
@@ -135,6 +125,67 @@
       </div>
     </footer>
 
+    <dialog id="modal" class="modal" aria-label="Detalle del modelo">
+      <div class="modal__body">
+        <div class="modal__media">
+          <img class="modal__img" alt="" width="1080" height="1440" />
+          <button class="modal__nav modal__nav--prev" type="button" aria-label="Modelo anterior">‹</button>
+          <button class="modal__nav modal__nav--next" type="button" aria-label="Modelo siguiente">›</button>
+        </div>
+        <div class="modal__info">
+          <h3 class="modal__title"></h3>
+          <p class="modal__desc">
+            Remeras unisex.<br />
+            Talles S, M, L, XL.<br />
+            100% algodón. 🪃<br />
+            No se estiran, no se deforman, no se achican.
+          </p>
+          <fieldset class="talles">
+            <legend>Talle</legend>
+            <div class="talles__opciones">
+              <label><input type="radio" name="talle" value="S" /><span>S</span></label>
+              <label><input type="radio" name="talle" value="M" /><span>M</span></label>
+              <label><input type="radio" name="talle" value="L" /><span>L</span></label>
+              <label><input type="radio" name="talle" value="XL" /><span>XL</span></label>
+            </div>
+          </fieldset>
+          <details class="guia">
+            <summary>Ver guía de talles</summary>
+            <table class="guia__tabla">
+              <caption>Medidas en centímetros. Pueden variar según el modelo.</caption>
+              <thead>
+                <tr><th scope="col">Talle</th><th scope="col">Ancho de pecho</th><th scope="col">Largo</th><th scope="col">Manga</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">S</th><td>48</td><td>68</td><td>18</td></tr>
+                <tr><th scope="row">M</th><td>49</td><td>70</td><td>20</td></tr>
+                <tr><th scope="row">L</th><td>50</td><td>74</td><td>21</td></tr>
+                <tr><th scope="row">XL</th><td>52</td><td>76</td><td>22</td></tr>
+              </tbody>
+            </table>
+            <p class="guia__titulo">Cómo medir</p>
+            <p>Apoyá la remera sobre una superficie plana.</p>
+            <ul class="guia__pasos">
+              <li><strong>Ancho de pecho:</strong> de costura a costura de las axilas.</li>
+              <li><strong>Largo:</strong> desde el cuello hasta la parte inferior.</li>
+              <li><strong>Manga:</strong> desde la costura del hombro hasta el puño.</li>
+            </ul>
+          </details>
+          <fieldset class="colores">
+            <legend>Color</legend>
+            <div class="colores__opciones">
+              <label><input type="radio" name="color" value="Negra" /><span class="colores__muestra colores__muestra--negra" title="Negra"></span><span class="colores__nombre">Negra</span></label>
+              <label><input type="radio" name="color" value="Blanca" /><span class="colores__muestra colores__muestra--blanca" title="Blanca"></span><span class="colores__nombre">Blanca</span></label>
+            </div>
+          </fieldset>
+          <div class="pedido">
+            <a class="btn pedido__btn" target="_blank" rel="noopener">Realizar pedido</a>
+            <p class="modal__hint">Elegí talle y color para realizar el pedido.</p>
+          </div>
+        </div>
+        <button class="modal__close" type="button" aria-label="Cerrar">×</button>
+      </div>
+    </dialog>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
